@@ -10,7 +10,10 @@ status: shipped
 
 ### 1. Agent World — Gamified Agent Dashboard
 **Repo:** `studious-umbrella` → `agent-world/index.html`  
-**Status:** ✅ Merged to main
+**Status:** ✅ Live on Vercel  
+**Live URL:** https://agent-world-cam6stef.vercel.app  
+**Branch alias:** https://agent-world-git-main-cam6stef.vercel.app  
+**GitHub:** https://github.com/morrisstephon51/studious-umbrella/tree/main/agent-world
 
 Built a Sims-style single-file React 18 app (CDN + Babel, no build step) showing all 8 agents as animated characters with:
 - Plumbob, thought bubbles, walk/think/sleep CSS animations
@@ -18,6 +21,8 @@ Built a Sims-style single-file React 18 app (CDN + Babel, no build step) showing
 - Isometric grid floor
 - Sliding detail panel + XP leaderboard
 - Agents: AXIS, CONTENT, GRANT, CAREER, ENROLLMENT, VIDEO, ARCHITECT, COMMUNITY
+
+Auto-redeploys on every push to `studious-umbrella` main.
 
 ---
 
@@ -94,6 +99,19 @@ SMTP_TO=morrisstephon51@gmail.com
 **Status:** ✅ Live
 
 Auto-triggers on fuzzy tasks. Asks 4 structured questions (Goal, Constraints, Success criteria, Tradeoffs), then produces a 3-line brief before executing.
+
+---
+
+## Live URLs — Everything Built
+
+| Project | URL |
+|---|---|
+| **Agent World** | https://agent-world-cam6stef.vercel.app |
+| **The Plug AI (psychic-bassoon)** | https://psychic-bassoon-cam6stef.vercel.app |
+| **Content Machine** | https://content-machine-cam6stef.vercel.app |
+| **AI Video Reel Generator** | https://ai-video-reel-generator-cam6stef.vercel.app |
+| **Stefan Portfolio** | https://stefan-portfolio-cam6stef.vercel.app |
+| **Community Intake Routing** | https://community-intake-routing-cam6stef.vercel.app |
 
 ---
 
